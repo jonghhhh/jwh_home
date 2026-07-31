@@ -35,7 +35,7 @@
 
   /* 스크롤 리빌 */
   var revealTargets = document.querySelectorAll(
-    ".section-title, .section-intro, .about-grid, .cluster, .books, .course, .act-col, .link-group"
+    ".section-title, .section-intro, .creds-grid, .cluster, .promo-card, .chapter, .film, .course-h1, .course-tag, .course-intro, .course-meta, .link-group"
   );
   revealTargets.forEach(function (el) { el.setAttribute("data-reveal", ""); });
   if (reduceMotion || !("IntersectionObserver" in window)) {
@@ -89,7 +89,7 @@
         var d = Math.sqrt(dx * dx + dy * dy);
         if (d < LINK) {
           var a = (1 - d / LINK) * 0.16;
-          ctx.strokeStyle = "rgba(56,199,214," + a.toFixed(3) + ")";
+          ctx.strokeStyle = "rgba(242,179,61," + a.toFixed(3) + ")";
           ctx.lineWidth = 0.7;
           ctx.beginPath();
           ctx.moveTo(nodes[i].x, nodes[i].y);
@@ -101,7 +101,7 @@
     // 노드
     for (var k = 0; k < nodes.length; k++) {
       ctx.beginPath();
-      ctx.fillStyle = "rgba(120,210,218,0.5)";
+      ctx.fillStyle = "rgba(246,229,190,0.55)";
       ctx.arc(nodes[k].x, nodes[k].y, nodes[k].r, 0, Math.PI * 2);
       ctx.fill();
     }
@@ -126,7 +126,7 @@
     var mid = h * 0.84;
     ctx.beginPath();
     ctx.lineWidth = cfg.width;
-    ctx.strokeStyle = "rgba(43,179,186," + cfg.alpha + ")";
+    ctx.strokeStyle = "rgba(242,77,92," + cfg.alpha + ")";
     for (var x = 0; x <= w; x += 4) {
       var nx = x / w;
       var y = mid + Math.sin(nx * Math.PI * 2 * cfg.freq + t * cfg.speed) * (h * cfg.amp) * Math.sin(nx * Math.PI);
